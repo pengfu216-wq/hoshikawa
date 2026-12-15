@@ -4,3 +4,5 @@
 Hoshikawa.html linguist-generated=true
 letters.js linguist-generated=true
 vendor/* linguist-vendored=true
+downloads/Hoshikawa.blend filter=lfs diff=lfs merge=lfs -text
+*.zip binary

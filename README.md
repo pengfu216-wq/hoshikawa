@@ -8,16 +8,18 @@
 
 ## 下载项目
 
-仓库的 **Releases** 中提供以下四个独立文件，下载后可使用 [SHA256SUMS.txt](SHA256SUMS.txt) 核对完整性。
+点击文件名，在 GitHub 文件页中选择 **Download raw file** 即可保存。
 
 | 文件 | 用途 |
 | --- | --- |
-| `Hoshikawa.html` | 下载后直接打开，离线实时漫游 |
-| `Hoshikawa.blend` | 在 Blender 4.3.2 或兼容版本中编辑场景 |
-| `Hoshikawa-source.zip` | 可独立重建网页和 Blender 工程的源文件 |
-| `Hoshikawa-views.zip` | 14 张高清画面，含街景、星空和店内细节 |
+| [`Hoshikawa.html`](Hoshikawa.html) | 下载后直接打开，离线实时漫游 |
+| [`Hoshikawa.blend`](downloads/Hoshikawa.blend) | 在 Blender 4.3.2 或兼容版本中编辑场景 |
+| [`Hoshikawa-source.zip`](downloads/Hoshikawa-source.zip) | 可独立重建网页和 Blender 工程的源文件 |
+| [`Hoshikawa-views.zip`](downloads/Hoshikawa-views.zip) | 14 张高清画面，含街景、星空和店内细节 |
 
-仓库根目录还保留了可直接使用的网页和按目录展开的源码。预览图只用于展示，街景运行时不会加载它们。
+Blender 工程通过 Git LFS 存储，完整文件为 175,649,886 字节。使用 Git 克隆仓库时，请安装 Git LFS 并在仓库中运行 `git lfs pull`。也可直接通过上表下载单个文件。预览图只用于展示，街景运行时不会加载它们。
+
+在已检出的仓库根目录可执行 `sha256sum -c SHA256SUMS.txt` 核对以上四个文件。校验值见 [SHA256SUMS.txt](SHA256SUMS.txt)。
 
 ## 打开街景
 

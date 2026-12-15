@@ -14,3 +14,6 @@ Thumbs.db
 .env.*
 *.pem
 *.key
+!downloads/Hoshikawa.blend
+!downloads/Hoshikawa-views.zip
+!downloads/Hoshikawa-source.zip
