@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.m4a binary
+*.jpg binary
+Hoshikawa.html linguist-generated=true
+letters.js linguist-generated=true
+vendor/* linguist-vendored=true

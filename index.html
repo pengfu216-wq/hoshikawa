@@ -1,0 +1,24 @@
+<!doctype html><html lang="zh"><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover"><title>星川 · 雨あがり</title>
+<style>
+*{box-sizing:border-box;touch-action:none;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+body{margin:0;background:#12162e;color:white;overflow:hidden;font:14px system-ui,sans-serif}
+canvas{display:block;cursor:grab;position:fixed;inset:0;z-index:0}canvas:active{cursor:grabbing}
+nav,aside,#walk{position:fixed;z-index:3;bottom:max(4%,env(safe-area-inset-bottom));transition:opacity .55s}
+nav{right:3%;display:flex;gap:8px}aside,button{background:#11172cb3;backdrop-filter:blur(12px);padding:11px 16px;border:1px solid #fff4;color:white;border-radius:28px;letter-spacing:1px;line-height:20px}
+aside{left:3%;pointer-events:none}button{cursor:pointer;font-size:14px}button:hover{background:#25344ddd}
+#walk,.mobile{display:none}#walk{left:3%}
+.quiet nav,.quiet #walk,.quiet aside{opacity:0;pointer-events:none}
+@media(max-width:1060px){aside{bottom:15%;font-size:12px;max-width:94vw}button{font-size:13px;padding:10px}}
+@media(pointer:coarse){#walk,.mobile{display:block}aside{bottom:18%}.desktop{display:none}}
+@media(max-width:420px){nav{gap:4px}button{letter-spacing:0;padding:10px 8px}}
+.loading canvas,.loading nav,.loading #walk,.loading aside{opacity:0;pointer-events:none}
+.loading{background:linear-gradient(#0c1035,#3a4169 48%,#bc6989 77%,#332239)}
+#wait{display:none;z-index:4;}.loading #wait{display:block;position:fixed;bottom:4%;left:4%;background:#13162899;border-radius:30px;padding:11px 18px;letter-spacing:.08em}
+@media(max-width:378px){nav{gap:3px}button{font-size:12px;padding:9px 6px}#walk{left:2%}nav{right:2%}}
+@media(max-width:330px){#walk{bottom:18%}aside{bottom:32%}}
+</style><body class="loading"><span id="wait">星川　·　正在构建街景</span>
+<aside><span class="desktop">拖动环顾　滚轮变焦　WASD 行走　V 换景　空格漫游　H 隐藏</span><span class="mobile">拖动环顾　双指变焦　点「换景」到便利店</span></aside>
+<nav><button id="view" title="V 换景，数字键 1 至 9 和 0，B 候车亭，C 咖啡店">换景</button><button id="sound">♫　配乐</button><button id="photo">拍照</button><button id="auto">Ⅱ　暂停漫游</button></nav><button id="walk">按住前进</button>
+<noscript><style>.loading #wait{display:none}noscript{display:block;max-width:32em;margin:12vh auto;padding:24px;font-size:16px;line-height:1.8}</style>请先保存「星川」HTML 文件，再用启用了 JavaScript 和 WebGL 2 的浏览器打开。文件包含完整的街景，可离线漫游。</noscript>
+<audio loop preload="none" src="audio/ambience.m4a"></audio>
+<script src="vendor/three.min.js"></script><script src="letters.js"></script><script src="riverside.js"></script><script src="town.js"></script></body></html>
